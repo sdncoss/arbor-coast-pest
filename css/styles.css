@@ -295,3 +295,10 @@
 .legal li::marker{color:var(--sage);}
 .legal li:last-child{margin-bottom:0;}
 .legal a{color:var(--teal-mid);text-decoration:underline;}
+
+/* ---------- SMS consent ---------- */
+.consent{margin:-4px 0 22px;}
+.consent-check{display:flex;gap:12px;align-items:flex-start;font-size:0.82rem;line-height:1.5;color:#4B5750;cursor:pointer;}
+.consent-check input{width:18px;height:18px;margin-top:2px;flex:0 0 18px;accent-color:var(--teal-deep);}
+.consent-links{margin:10px 0 0 30px;font-size:0.82rem;}
+.consent-links a{color:var(--teal-mid);text-decoration:underline;}
